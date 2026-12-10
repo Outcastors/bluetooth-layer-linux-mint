@@ -6,7 +6,7 @@ Kept here so anyone with the same dongle can recognise their problem fast.
 
 ## 0. The original problem
 
-![Bluetooth turned off](screenshots/01-bluetooth-turned-off-gnome-settings.png)
+![Bluetooth turned off](screenshots/bluetooth-turned-off-panel.png)
 
 ```
 $ uname -r; echo $XDG_CURRENT_DESKTOP; lsusb | grep -i bluetooth

@@ -8,7 +8,7 @@ kernel, and without depending on Mint/GNOME Settings.
 > controller live, speaker + neckband connected and working, on kernel
 > **5.15.0-208-generic**, in both **Cinnamon and GNOME** (via SDDM).
 
-![Bluetooth turned off in GNOME Settings — the toggle would click but never turn on](docs/screenshots/01-bluetooth-turned-off-gnome-settings.png)
+![Bluetooth turned off in GNOME Settings — the toggle would click but never turn on](docs/screenshots/bluetooth-turned-off-panel.png)
 
 *The original problem: Settings shows "Bluetooth Turned Off", the toggle
 clicks but never turns on, and `bluetoothctl show` says
