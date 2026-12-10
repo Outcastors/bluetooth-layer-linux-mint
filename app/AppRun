@@ -1,0 +1,16 @@
+#!/bin/bash
+# AppImage FUSE mount ko root (sudo/pkexec) access nahi kar sakta —
+# isiliye pehle saari files asli jagah copy karo, phir wahan se chalao.
+HERE="$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")"
+export APPDIR="$HERE"
+REAL_BIN="$HOME/.local/share/bluetooth-layer/bin"
+mkdir -p "$REAL_BIN"
+cp -f "$HERE/usr/bin/"* "$REAL_BIN/" 2>/dev/null
+chmod +x "$REAL_BIN/"* 2>/dev/null || true
+if command -v python3 >/dev/null 2>&1 && python3 -c "import tkinter" 2>/dev/null; then
+  exec python3 "$REAL_BIN/bluetooth-layer-v4.py" "$@"
+fi
+echo "GUI ke liye python3-tk nahi mila — terminal mode me khul raha hai, kaam wahi hoga."
+echo "GUI chahiye to: sudo apt install -y python3-tk  (phir AppImage dobara chalao)"
+echo ""
+exec bash "$REAL_BIN/bluetooth-layer.sh" --menu

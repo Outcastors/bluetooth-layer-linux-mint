@@ -1,0 +1,13 @@
+[Unit]
+Description=Bluetooth Doctor Watchdog — CSR clone keep-alive layer for Linux Mint
+After=bluetooth.service network.target
+Wants=bluetooth.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/bluetooth-watchdog.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

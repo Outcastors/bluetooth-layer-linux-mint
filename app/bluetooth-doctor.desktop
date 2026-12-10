@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Bluetooth Layer
+Comment=External Bluetooth layer for Mint — toggle and autoconnect in app, no Settings needed
+Exec=bluetooth-layer
+Icon=bluetooth-doctor
+Type=Application
+Categories=System;Settings;HardwareSettings;
+Terminal=false
+StartupNotify=true
+X-AppImage-Version=4.0.0
